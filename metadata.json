@@ -1,0 +1,6 @@
+{
+  "name": "Apex Velocity",
+  "description": "3D online multiplayer racing game with real-time Rapier physics, Colyseus WebSocket racing, customizable vehicles, tracks, economy, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
